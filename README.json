@@ -11,7 +11,7 @@
             {
               "node_type": "item",
               "title": "quill",
-              "description": "★ 47383 - Quill is a modern WYSIWYG editor built for compatibility and extensibility.",
+              "description": "★ 47380 - Quill is a modern WYSIWYG editor built for compatibility and extensibility.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -24,7 +24,7 @@
                 "open_issues": 663,
                 "owner": "slab",
                 "repo": "quill",
-                "stars": 47383,
+                "stars": 47379,
                 "topics": [
                   "editor",
                   "quill",
@@ -37,7 +37,7 @@
             {
               "node_type": "item",
               "title": "tiptap",
-              "description": "★ 39160 - The headless rich text editor framework for web artisans.",
+              "description": "★ 39167 - The headless rich text editor framework for web artisans.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -50,7 +50,7 @@
                 "open_issues": 965,
                 "owner": "ueberdosis",
                 "repo": "tiptap",
-                "stars": 39161,
+                "stars": 39167,
                 "topics": [
                   "editor",
                   "javascript",
@@ -70,7 +70,7 @@
             {
               "node_type": "item",
               "title": "Editor.js",
-              "description": "★ 32014 - A block-styled editor with clean JSON output.",
+              "description": "★ 32012 - A block-styled editor with clean JSON output.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -80,10 +80,10 @@
                 "language": "TypeScript",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-28T15:57:39Z",
-                "open_issues": 712,
+                "open_issues": 711,
                 "owner": "codex-team",
                 "repo": "editor.js",
-                "stars": 32015,
+                "stars": 32012,
                 "topics": [
                   "codex-editor",
                   "editor",
@@ -100,7 +100,7 @@
             {
               "node_type": "item",
               "title": "lexical",
-              "description": "★ 24062 - Lexical is an extensible text editor framework that provides excellent reliability, accessibility and performance.",
+              "description": "★ 24063 - Lexical is an extensible text editor framework that provides excellent reliability, accessibility and performance.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -109,11 +109,11 @@
                 "id": 318341089,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T18:02:44Z",
-                "open_issues": 525,
+                "last_commit": "2026-11-30T02:33:52Z",
+                "open_issues": 524,
                 "owner": "meta",
                 "repo": "lexical",
-                "stars": 24063,
+                "stars": 24065,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:04:09.791Z"
@@ -162,7 +162,7 @@
                 "open_issues": 425,
                 "owner": "tinymce",
                 "repo": "tinymce",
-                "stars": 16336,
+                "stars": 16337,
                 "topics": [
                   "contenteditable",
                   "editor",
@@ -247,7 +247,7 @@
                 "language": "JavaScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T15:36:04Z",
-                "open_issues": 675,
+                "open_issues": 672,
                 "owner": "ckeditor",
                 "repo": "ckeditor5",
                 "stars": 10521,
@@ -267,7 +267,7 @@
             {
               "node_type": "item",
               "title": "prosemirror",
-              "description": "★ 8688 - The ProseMirror WYSIWYM editor.",
+              "description": "★ 8690 - The ProseMirror WYSIWYM editor.",
               "children": [],
               "repo_info": {
                 "archived": true,
@@ -280,7 +280,7 @@
                 "open_issues": 111,
                 "owner": "ProseMirror",
                 "repo": "prosemirror",
-                "stars": 8689,
+                "stars": 8690,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:04:09.791Z"
@@ -288,7 +288,7 @@
             {
               "node_type": "item",
               "title": "ueditor",
-              "description": "★ 6752 - Baidu rich text.",
+              "description": "★ 6751 - Baidu rich text.",
               "children": [],
               "repo_info": {
                 "archived": true,
@@ -330,7 +330,7 @@
             {
               "node_type": "item",
               "title": "canvas-editor",
-              "description": "★ 5275 - rich text editor by canvas/svg.",
+              "description": "★ 5276 - rich text editor by canvas/svg.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -339,11 +339,11 @@
                 "id": 427384949,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T01:03:21Z",
-                "open_issues": 17,
+                "last_commit": "2026-11-29T10:16:39Z",
+                "open_issues": 15,
                 "owner": "Hufe921",
                 "repo": "canvas-editor",
-                "stars": 5275,
+                "stars": 5276,
                 "topics": [
                   "ai",
                   "browser",
@@ -444,7 +444,7 @@
             {
               "node_type": "item",
               "title": "mercury",
-              "description": "★ 2629 - Mercury Editor: The Rails HTML5 WYSIWYG editor.",
+              "description": "★ 2628 - Mercury Editor: The Rails HTML5 WYSIWYG editor.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -454,10 +454,10 @@
                 "language": "JavaScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-10-07T20:35:12Z",
-                "open_issues": 74,
+                "open_issues": 75,
                 "owner": "jejacks0n",
                 "repo": "mercury",
-                "stars": 2629,
+                "stars": 2628,
                 "topics": [
                   "deprecated-repo",
                   "javascript",
@@ -492,7 +492,7 @@
             {
               "node_type": "item",
               "title": "SunEditor",
-              "description": "★ 2044 - Pure javascript based WYSIWYG html editor, with no dependencies.",
+              "description": "★ 2045 - Pure javascript based WYSIWYG html editor, with no dependencies.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -505,7 +505,7 @@
                 "open_issues": 5,
                 "owner": "JiHong88",
                 "repo": "suneditor",
-                "stars": 2044,
+                "stars": 2045,
                 "topics": [
                   "cms",
                   "contenteditable",
@@ -670,7 +670,7 @@
             {
               "node_type": "item",
               "title": "am-editor",
-              "description": "★ 972 - A rich text collaborative editor framework that can use React and Vue custom plug-ins.",
+              "description": "★ 971 - A rich text collaborative editor framework that can use React and Vue custom plug-ins.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -683,7 +683,7 @@
                 "open_issues": 63,
                 "owner": "red-axe",
                 "repo": "am-editor",
-                "stars": 972,
+                "stars": 971,
                 "topics": [
                   "am-editor",
                   "collaborative-editor",
@@ -716,8 +716,8 @@
                 "id": 783130366,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T16:47:21Z",
-                "open_issues": 34,
+                "last_commit": "2026-11-29T15:07:57Z",
+                "open_issues": 32,
                 "owner": "wangeditor-next",
                 "repo": "wangEditor-next",
                 "stars": 857,
@@ -734,7 +734,7 @@
             {
               "node_type": "item",
               "title": "hugerte",
-              "description": "★ 639 - MIT-licensed fork of TinyMCE, the world's #1 JavaScript library for rich text editing, which switched from MIT to a GPL-or-pay license model in its latest version.",
+              "description": "★ 640 - MIT-licensed fork of TinyMCE, the world's #1 JavaScript library for rich text editing, which switched from MIT to a GPL-or-pay license model in its latest version.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -747,7 +747,7 @@
                 "open_issues": 61,
                 "owner": "hugerte",
                 "repo": "hugerte",
-                "stars": 639,
+                "stars": 640,
                 "topics": [
                   "contenteditable",
                   "editor",
@@ -796,7 +796,7 @@
             {
               "node_type": "item",
               "title": "tiptap",
-              "description": "★ 39160 - The headless rich text editor framework for web artisans.",
+              "description": "★ 39167 - The headless rich text editor framework for web artisans.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -809,7 +809,7 @@
                 "open_issues": 965,
                 "owner": "ueberdosis",
                 "repo": "tiptap",
-                "stars": 39161,
+                "stars": 39167,
                 "topics": [
                   "editor",
                   "javascript",
@@ -829,7 +829,7 @@
             {
               "node_type": "item",
               "title": "vue-quill-editor",
-              "description": "★ 7384 - Quill editor component for Vue, support SPA and SSR.",
+              "description": "★ 7385 - Quill editor component for Vue, support SPA and SSR.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -842,7 +842,7 @@
                 "open_issues": 263,
                 "owner": "surmon-china",
                 "repo": "vue-quill-editor",
-                "stars": 7384,
+                "stars": 7385,
                 "topics": [
                   "editor",
                   "editor-plugin",
@@ -982,7 +982,7 @@
             {
               "node_type": "item",
               "title": "tiptap",
-              "description": "★ 39160 - The headless rich text editor framework for web artisans.",
+              "description": "★ 39167 - The headless rich text editor framework for web artisans.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -995,7 +995,7 @@
                 "open_issues": 965,
                 "owner": "ueberdosis",
                 "repo": "tiptap",
-                "stars": 39161,
+                "stars": 39167,
                 "topics": [
                   "editor",
                   "javascript",
@@ -1015,7 +1015,7 @@
             {
               "node_type": "item",
               "title": "slate",
-              "description": "★ 31756 - A completely customizable framework for building rich text editors.",
+              "description": "★ 31754 - A completely customizable framework for building rich text editors.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1028,7 +1028,7 @@
                 "open_issues": 17,
                 "owner": "ianstormtaylor",
                 "repo": "slate",
-                "stars": 31756,
+                "stars": 31754,
                 "topics": [
                   "browser",
                   "editor",
@@ -1066,7 +1066,7 @@
             {
               "node_type": "item",
               "title": "plate",
-              "description": "★ 16725 - A rich-text editor powered by AI.",
+              "description": "★ 16723 - A rich-text editor powered by AI.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1075,11 +1075,11 @@
                 "id": 225260962,
                 "language": "TypeScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-29T02:55:01Z",
-                "open_issues": 2,
+                "last_commit": "2026-11-30T03:17:46Z",
+                "open_issues": 23,
                 "owner": "udecode",
                 "repo": "plate",
-                "stars": 16725,
+                "stars": 16723,
                 "topics": [
                   "ai",
                   "mcp",
@@ -1366,7 +1366,7 @@
             {
               "node_type": "item",
               "title": "tui.editor",
-              "description": "★ 17982 - Markdown WYSIWYG Editor. GFM Standard + Chart & UML Extensible.",
+              "description": "★ 17983 - Markdown WYSIWYG Editor. GFM Standard + Chart & UML Extensible.",
               "children": [],
               "repo_info": {
                 "archived": true,
@@ -1379,7 +1379,7 @@
                 "open_issues": 643,
                 "owner": "nhn",
                 "repo": "tui.editor",
-                "stars": 17982,
+                "stars": 17983,
                 "topics": [
                   "chart",
                   "commonmark",
@@ -1400,7 +1400,7 @@
             {
               "node_type": "item",
               "title": "milkdown",
-              "description": "★ 12100 - Plugin driven WYSIWYG markdown editor framework.",
+              "description": "★ 12102 - Plugin driven WYSIWYG markdown editor framework.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1409,11 +1409,11 @@
                 "id": 345922282,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-29T01:00:22Z",
+                "last_commit": "2026-11-29T13:08:10Z",
                 "open_issues": 33,
                 "owner": "Milkdown",
                 "repo": "milkdown",
-                "stars": 12100,
+                "stars": 12102,
                 "topics": [
                   "editor",
                   "gfm",
@@ -1434,7 +1434,7 @@
             {
               "node_type": "item",
               "title": "simplemde-markdown-editor",
-              "description": "★ 10131 - A simple, beautiful, and embeddable JavaScript Markdown editor. Delightful editing for beginners and experts alike. Features built-in autosaving and spell checking.",
+              "description": "★ 10130 - A simple, beautiful, and embeddable JavaScript Markdown editor. Delightful editing for beginners and experts alike. Features built-in autosaving and spell checking.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1447,7 +1447,7 @@
                 "open_issues": 291,
                 "owner": "sparksuite",
                 "repo": "simplemde-markdown-editor",
-                "stars": 10131,
+                "stars": 10130,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:04:09.791Z"
@@ -1607,7 +1607,7 @@
             {
               "node_type": "item",
               "title": "md4x",
-              "description": "★ 418 - Fast and small markdown parser and renderer.",
+              "description": "★ 419 - Fast and small markdown parser and renderer.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1620,7 +1620,7 @@
                 "open_issues": 5,
                 "owner": "unjs",
                 "repo": "md4x",
-                "stars": 418,
+                "stars": 419,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:04:09.791Z"
@@ -1635,7 +1635,7 @@
             {
               "node_type": "item",
               "title": "editor.md",
-              "description": "★ 14311 - The open source embeddable online markdown editor (component).",
+              "description": "★ 14314 - The open source embeddable online markdown editor (component).",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1648,7 +1648,7 @@
                 "open_issues": 579,
                 "owner": "pandao",
                 "repo": "editor.md",
-                "stars": 14312,
+                "stars": 14314,
                 "topics": [
                   "codemirror",
                   "commonmark",
@@ -1679,7 +1679,7 @@
             {
               "node_type": "item",
               "title": "milkdown",
-              "description": "★ 12100 - Plugin driven WYSIWYG markdown editor framework.",
+              "description": "★ 12102 - Plugin driven WYSIWYG markdown editor framework.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1688,11 +1688,11 @@
                 "id": 345922282,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-29T01:00:22Z",
+                "last_commit": "2026-11-29T13:08:10Z",
                 "open_issues": 33,
                 "owner": "Milkdown",
                 "repo": "milkdown",
-                "stars": 12100,
+                "stars": 12102,
                 "topics": [
                   "editor",
                   "gfm",
@@ -1748,7 +1748,7 @@
             {
               "node_type": "item",
               "title": "mdx",
-              "description": "★ 19871 - MDX is an authorable format that lets you seamlessly use JSX in your markdown documents. You can import components, like interactive charts or notifications, and export metadata. This makes writing long-form content with components a blast.",
+              "description": "★ 19873 - MDX is an authorable format that lets you seamlessly use JSX in your markdown documents. You can import components, like interactive charts or notifications, and export metadata. This makes writing long-form content with components a blast.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1761,7 +1761,7 @@
                 "open_issues": 22,
                 "owner": "mdx-js",
                 "repo": "mdx",
-                "stars": 19871,
+                "stars": 19874,
                 "topics": [
                   "jsx",
                   "markdown",
@@ -1804,7 +1804,7 @@
             {
               "node_type": "item",
               "title": "milkdown",
-              "description": "★ 12100 - Plugin driven WYSIWYG markdown editor framework.",
+              "description": "★ 12102 - Plugin driven WYSIWYG markdown editor framework.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1813,11 +1813,11 @@
                 "id": 345922282,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-29T01:00:22Z",
+                "last_commit": "2026-11-29T13:08:10Z",
                 "open_issues": 33,
                 "owner": "Milkdown",
                 "repo": "milkdown",
-                "stars": 12100,
+                "stars": 12102,
                 "topics": [
                   "editor",
                   "gfm",
@@ -1872,7 +1872,7 @@
             {
               "node_type": "item",
               "title": "marked",
-              "description": "★ 37331 - A markdown parser and compiler. Built for speed.",
+              "description": "★ 37330 - A markdown parser and compiler. Built for speed.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1882,7 +1882,7 @@
                 "language": "TypeScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T22:18:03Z",
-                "open_issues": 61,
+                "open_issues": 62,
                 "owner": "markedjs",
                 "repo": "marked",
                 "stars": 37331,
@@ -1900,7 +1900,7 @@
             {
               "node_type": "item",
               "title": "markdown-it",
-              "description": "★ 22071 - Markdown parser, done right. 100% CommonMark support, extensions, syntax plugins & high speed.",
+              "description": "★ 22072 - Markdown parser, done right. 100% CommonMark support, extensions, syntax plugins & high speed.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1910,10 +1910,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-10-23T18:32:33Z",
-                "open_issues": 23,
+                "open_issues": 20,
                 "owner": "markdown-it",
                 "repo": "markdown-it",
-                "stars": 22071,
+                "stars": 22072,
                 "topics": [
                   "commonmark",
                   "javascript",
@@ -1925,7 +1925,7 @@
             {
               "node_type": "item",
               "title": "showdown",
-              "description": "★ 14881 - A bidirectional MD to HTML to MD converter written in Javascript.",
+              "description": "★ 14879 - A bidirectional MD to HTML to MD converter written in Javascript.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1938,7 +1938,7 @@
                 "open_issues": 252,
                 "owner": "showdownjs",
                 "repo": "showdown",
-                "stars": 14881,
+                "stars": 14879,
                 "topics": [
                   "converter",
                   "gfm",
@@ -1956,7 +1956,7 @@
             {
               "node_type": "item",
               "title": "turndown",
-              "description": "★ 11523 - An HTML to Markdown converter written in JavaScript.",
+              "description": "★ 11531 - An HTML to Markdown converter written in JavaScript.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1969,7 +1969,7 @@
                 "open_issues": 162,
                 "owner": "mixmark-io",
                 "repo": "turndown",
-                "stars": 11523,
+                "stars": 11531,
                 "topics": [
                   "browser",
                   "commonmark",
@@ -1986,7 +1986,7 @@
             {
               "node_type": "item",
               "title": "remark",
-              "description": "★ 9048 - remark is a Markdown processor powered by plugins part of the unified collective.",
+              "description": "★ 9049 - remark is a Markdown processor powered by plugins part of the unified collective.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1999,7 +1999,7 @@
                 "open_issues": 10,
                 "owner": "remarkjs",
                 "repo": "remark",
-                "stars": 9048,
+                "stars": 9049,
                 "topics": [
                   "ast",
                   "commonmark",
@@ -2109,7 +2109,7 @@
             {
               "node_type": "item",
               "title": "markdown-exit",
-              "description": "★ 1373 - Fast, customizable Markdown parser and renderer with full CommonMark support. TypeScript rewrite of markdown-it with enhancements.",
+              "description": "★ 1374 - Fast, customizable Markdown parser and renderer with full CommonMark support. TypeScript rewrite of markdown-it with enhancements.",
               "children": [
                 {
                   "node_type": "item",
@@ -2183,7 +2183,7 @@
             {
               "node_type": "item",
               "title": "md4x",
-              "description": "★ 418 - Fast and small markdown parser and renderer.",
+              "description": "★ 419 - Fast and small markdown parser and renderer.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2196,7 +2196,7 @@
                 "open_issues": 5,
                 "owner": "unjs",
                 "repo": "md4x",
-                "stars": 418,
+                "stars": 419,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:04:09.791Z"
@@ -2232,7 +2232,7 @@
             {
               "node_type": "item",
               "title": "goldmark",
-              "description": "★ 5117 - A markdown parser written in Go. Easy to extend, standard(CommonMark) compliant, well structured.",
+              "description": "★ 5116 - A markdown parser written in Go. Easy to extend, standard(CommonMark) compliant, well structured.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2245,7 +2245,7 @@
                 "open_issues": 8,
                 "owner": "yuin",
                 "repo": "goldmark",
-                "stars": 5117,
+                "stars": 5116,
                 "topics": [
                   "commonmark",
                   "go",
@@ -2303,8 +2303,8 @@
                 "id": 692146,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-27T21:30:09Z",
-                "open_issues": 27,
+                "last_commit": "2026-11-29T23:13:57Z",
+                "open_issues": 26,
                 "owner": "Python-Markdown",
                 "repo": "markdown",
                 "stars": 4260,
@@ -2350,7 +2350,7 @@
             {
               "node_type": "item",
               "title": "parsedown",
-              "description": "★ 15056 - Better Markdown Parser in PHP.",
+              "description": "★ 15059 - Better Markdown Parser in PHP.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2363,7 +2363,7 @@
                 "open_issues": 186,
                 "owner": "erusev",
                 "repo": "parsedown",
-                "stars": 15058,
+                "stars": 15059,
                 "topics": [
                   "markdown",
                   "markdown-parser",
@@ -2404,7 +2404,7 @@
             {
               "node_type": "item",
               "title": "commonmark-java",
-              "description": "★ 2708 - Java library for parsing and rendering CommonMark (Markdown).",
+              "description": "★ 2709 - Java library for parsing and rendering CommonMark (Markdown).",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2413,11 +2413,11 @@
                 "id": 39477878,
                 "language": "Java",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-11-28T03:57:55Z",
-                "open_issues": 14,
+                "last_commit": "2026-11-30T03:15:21Z",
+                "open_issues": 13,
                 "owner": "commonmark",
                 "repo": "commonmark-java",
-                "stars": 2708,
+                "stars": 2709,
                 "topics": [
                   "commonmark",
                   "java",
@@ -2439,7 +2439,7 @@
             {
               "node_type": "item",
               "title": "markdig",
-              "description": "★ 5361 - A fast, powerful, CommonMark compliant, extensible Markdown processor for .NET.",
+              "description": "★ 5362 - A fast, powerful, CommonMark compliant, extensible Markdown processor for .NET.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2452,7 +2452,7 @@
                 "open_issues": 112,
                 "owner": "xoofx",
                 "repo": "markdig",
-                "stars": 5361,
+                "stars": 5362,
                 "topics": [
                   "commonmark",
                   "commonmark-parsing",
@@ -2480,7 +2480,7 @@
         {
           "node_type": "item",
           "title": "monaco-editor",
-          "description": "★ 47021 - A browser based code editor.",
+          "description": "★ 47023 - A browser based code editor.",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2489,11 +2489,11 @@
             "id": 60630844,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T07:45:31Z",
+            "last_commit": "2026-11-29T07:59:25Z",
             "open_issues": 907,
             "owner": "microsoft",
             "repo": "monaco-editor",
-            "stars": 47022,
+            "stars": 47024,
             "topics": [
               "browser",
               "editor",
@@ -2507,7 +2507,7 @@
         {
           "node_type": "item",
           "title": "jsoncrack.com",
-          "description": "★ 44631 - Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML, CSV and more, into interactive graphs.",
+          "description": "★ 44633 - Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML, CSV and more, into interactive graphs.",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2520,7 +2520,7 @@
             "open_issues": 48,
             "owner": "AykutSarac",
             "repo": "jsoncrack.com",
-            "stars": 44631,
+            "stars": 44633,
             "topics": [
               "csv",
               "diagrams",
@@ -2559,7 +2559,7 @@
         {
           "node_type": "item",
           "title": "ace",
-          "description": "★ 27137 - Ace is a standalone code editor written in JavaScript. Our goal is to create a browser based editor that matches and extends the features, usability and performance of existing native editors such as TextMate, Vim or Eclipse. It can be easily embedded in any web page or JavaScript application. Ace is developed as the primary editor for Cloud9 IDE and the successor of the Mozilla Skywriter (Bespin) Project.",
+          "description": "★ 27136 - Ace is a standalone code editor written in JavaScript. Our goal is to create a browser based editor that matches and extends the features, usability and performance of existing native editors such as TextMate, Vim or Eclipse. It can be easily embedded in any web page or JavaScript application. Ace is developed as the primary editor for Cloud9 IDE and the successor of the Mozilla Skywriter (Bespin) Project.",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2580,7 +2580,7 @@
         {
           "node_type": "item",
           "title": "codesandbox-client",
-          "description": "★ 13662 - An online code editor tailored for web application development 🏖️",
+          "description": "★ 13665 - An online code editor tailored for web application development 🏖️",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2593,7 +2593,7 @@
             "open_issues": 616,
             "owner": "codesandbox",
             "repo": "codesandbox-client",
-            "stars": 13662,
+            "stars": 13665,
             "topics": [
               "angular",
               "codesandbox",
@@ -2618,8 +2618,8 @@
             "id": 326474202,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2025-11-21T07:32:57Z",
-            "open_issues": 23,
+            "last_commit": "2026-11-29T18:47:18Z",
+            "open_issues": 24,
             "owner": "suren-atoyan",
             "repo": "monaco-loader",
             "stars": 239,
@@ -2651,7 +2651,7 @@
                 "open_issues": 731,
                 "owner": "benweet",
                 "repo": "stackedit",
-                "stars": 23110,
+                "stars": 23109,
                 "topics": [
                   "blogger",
                   "couchdb",
@@ -2674,7 +2674,7 @@
             {
               "node_type": "item",
               "title": "md",
-              "description": "★ 13571 - WeChat Markdown Editor.",
+              "description": "★ 13574 - WeChat Markdown Editor.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2683,11 +2683,11 @@
                 "id": 218952803,
                 "language": "TypeScript",
                 "license": "WTFPL",
-                "last_commit": "2026-11-29T02:44:01Z",
+                "last_commit": "2026-11-29T13:49:59Z",
                 "open_issues": 14,
                 "owner": "doocs",
                 "repo": "md",
-                "stars": 13570,
+                "stars": 13573,
                 "topics": [
                   "ai-bot",
                   "doocs",
@@ -2775,8 +2775,8 @@
                 "id": 379546797,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2025-12-05T04:11:25Z",
-                "open_issues": 8,
+                "last_commit": "2026-11-29T13:07:24Z",
+                "open_issues": 6,
                 "owner": "bazingaedward",
                 "repo": "monaco-editor-vue3",
                 "stars": 173,
@@ -2798,7 +2798,7 @@
             {
               "node_type": "item",
               "title": "monaco-react",
-              "description": "★ 4761 - Monaco Editor for React - use the monaco-editor in any React application without needing to use webpack (or rollup/parcel/etc) configuration files / plugins.",
+              "description": "★ 4763 - Monaco Editor for React - use the monaco-editor in any React application without needing to use webpack (or rollup/parcel/etc) configuration files / plugins.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2807,11 +2807,11 @@
                 "id": 192164198,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-10-26T20:25:27Z",
+                "last_commit": "2026-11-29T18:47:15Z",
                 "open_issues": 19,
                 "owner": "suren-atoyan",
                 "repo": "monaco-react",
-                "stars": 4761,
+                "stars": 4763,
                 "topics": [
                   "editor",
                   "monaco",
@@ -2956,7 +2956,7 @@
             "open_issues": 258,
             "owner": "josdejong",
             "repo": "jsoneditor",
-            "stars": 12267,
+            "stars": 12266,
             "topics": []
           },
           "first_seen": "2026-08-28T06:04:09.791Z"
@@ -3017,7 +3017,7 @@
             {
               "node_type": "item",
               "title": "grapesjs",
-              "description": "★ 26441 - The embeddable drag-and-drop builder.",
+              "description": "★ 26445 - The embeddable drag-and-drop builder.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -3030,7 +3030,7 @@
                 "open_issues": 22,
                 "owner": "GrapesJS",
                 "repo": "grapesjs",
-                "stars": 26444,
+                "stars": 26446,
                 "topics": [
                   "drag-and-drop",
                   "framework",
@@ -3051,7 +3051,7 @@
             {
               "node_type": "item",
               "title": "VvvebJs",
-              "description": "★ 8743 - Drag and drop website builder javascript library.",
+              "description": "★ 8742 - Drag and drop website builder javascript library.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -3064,7 +3064,7 @@
                 "open_issues": 308,
                 "owner": "givanz",
                 "repo": "VvvebJs",
-                "stars": 8743,
+                "stars": 8742,
                 "topics": [
                   "bootstrap",
                   "bootstrap5",
@@ -3100,7 +3100,7 @@
             {
               "node_type": "item",
               "title": "Excalidraw",
-              "description": "★ 136464 - Virtual whiteboard for sketching hand-drawn like diagrams.",
+              "description": "★ 136529 - Virtual whiteboard for sketching hand-drawn like diagrams.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -3109,11 +3109,11 @@
                 "id": 231283452,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T21:41:28Z",
-                "open_issues": 3630,
+                "last_commit": "2026-11-29T20:20:38Z",
+                "open_issues": 3635,
                 "owner": "excalidraw",
                 "repo": "excalidraw",
-                "stars": 136471,
+                "stars": 136551,
                 "topics": [
                   "canvas",
                   "collaboration",
@@ -3380,7 +3380,7 @@
         {
           "node_type": "item",
           "title": "github-markdown-css",
-          "description": "★ 8956 - The minimal amount of CSS to replicate the GitHub Markdown style.",
+          "description": "★ 8957 - The minimal amount of CSS to replicate the GitHub Markdown style.",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3393,7 +3393,7 @@
             "open_issues": 2,
             "owner": "sindresorhus",
             "repo": "github-markdown-css",
-            "stars": 8956,
+            "stars": 8957,
             "topics": []
           },
           "first_seen": "2026-08-28T06:04:09.791Z"
@@ -3426,7 +3426,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T02:57:27.474Z",
+    "last_updated": "2026-11-30T03:18:31.476Z",
     "original_repository_info": {
       "archived": false,
       "description": "🔨  Open source WEB editor summary",
@@ -3434,7 +3434,7 @@
       "id": 142664655,
       "language": "Python",
       "license": "CC0-1.0",
-      "last_commit": "2026-11-28T23:44:34Z",
+      "last_commit": "2026-11-30T00:25:12Z",
       "open_issues": 0,
       "owner": "liuzi6612",
       "repo": "awesome-web-editor",
@@ -3460,7 +3460,7 @@
         "wysiwyg-js-editor"
       ]
     },
-    "original_repository_sha": "adbeaea40cb17f83f15f2944aa771a35e4f697db",
+    "original_repository_sha": "8e13176039236dbd14fd125318a7205052c29195",
     "enhanced_repository": "enhansome/enhansome-web-editor",
     "enhanced_repository_description": null,
     "title": "Awesome web editor with stars"
